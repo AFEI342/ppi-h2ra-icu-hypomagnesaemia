@@ -1,0 +1,93 @@
+{
+  "mimic": {
+    "n": 41293,
+    "unit_n": {
+      "Cardiac": 12287,
+      "SICU": 10999,
+      "MICU": 9045,
+      "MICU/SICU": 5925,
+      "Neuro": 2986,
+      "Other": 51
+    },
+    "ppi_share_by_unit": {
+      "Cardiac": [
+        12287,
+        0.379
+      ],
+      "MICU": [
+        9045,
+        0.783
+      ],
+      "MICU/SICU": [
+        5925,
+        0.778
+      ],
+      "Neuro": [
+        2986,
+        0.309
+      ],
+      "Other": [
+        51,
+        0.373
+      ],
+      "SICU": [
+        10999,
+        0.423
+      ]
+    },
+    "ng_any": 7047,
+    "ng_high": 1108,
+    "ng_vol_among_any": [
+      50.0,
+      150.0,
+      325.0,
+      650.0
+    ],
+    "int_surg": 632,
+    "ibd": 671,
+    "ibd_nomalf": 599,
+    "pre_icu_start": 7934,
+    "pre_icu_share_by_class": {
+      "0": [
+        21666,
+        0.113
+      ],
+      "1": [
+        24051,
+        0.228
+      ]
+    }
+  },
+  "eicu": {
+    "n": 22166,
+    "unit_n": {
+      "Med-Surg ICU": 9602,
+      "Cardiac": 5924,
+      "SICU": 2772,
+      "MICU": 2519,
+      "Neuro": 1349
+    },
+    "ppi_share_by_unit": {
+      "Cardiac": [
+        5924,
+        0.508
+      ],
+      "MICU": [
+        2519,
+        0.785
+      ],
+      "Med-Surg ICU": [
+        9602,
+        0.62
+      ],
+      "Neuro": [
+        1349,
+        0.6
+      ],
+      "SICU": [
+        2772,
+        0.759
+      ]
+    }
+  }
+}

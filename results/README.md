@@ -14,3 +14,5 @@ All files here are aggregate outputs; no patient-level data are included.
 | `revise_cum_incidence.csv` | Current: cumulative-incidence series |
 | `revise_hyperk_probe.json` | Current: negative-control sensitivity without the admission-year term |
 | `faers_ror.csv`, `faers_drug_counts.json` | Current: FAERS reporting odds ratios and report counts |
+| `revise2_models.json` | Current (Revision 2): ICU unit-adjusted and unit-stratified models (nadir and first post-baseline), clinical subgroups, unit-level measurement counts, and weighted/crude threshold distribution bridge |
+| `revise2_strata_desc.json` | Current (Revision 2): pre-dropna descriptive stratum counts across MIMIC-IV and eICU-CRD |
